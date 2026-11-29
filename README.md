@@ -41,12 +41,6 @@ Throughout this internship, I worked on six programming tasks that helped me str
 | 5 | Currency Converter | Converts currencies using exchange-rate data from an API. |
 | 6 | Web Scraping | Extracts news headlines from a website using BeautifulSoup. |
 
-## Project Documentation
-
-Detailed explanations of all six tasks, including their descriptions, features, technologies used, execution instructions, and output screenshots, are available here:
-
-**[View All Project Documentation](./Project-Documentation/README.md)**
-
 ## Repository Structure
 
 ```text
