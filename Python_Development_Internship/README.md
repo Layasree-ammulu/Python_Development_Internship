@@ -43,7 +43,7 @@ Developed a number guessing game in Python where the program generates a random 
 
 **Output Screenshot:**
 
-![Guess the Number Game](../Task-1-Guess-the-Number/screenshots/guess-number-output.png)
+<img width="973" height="706" alt="image" src="https://github.com/user-attachments/assets/f7582ff4-1ff3-4392-b84e-acfb09ba3698" />
 
 ---
 
@@ -72,7 +72,9 @@ Developed a menu-driven To-Do List application using Python dictionaries. The ap
 
 **Output Screenshot:**
 
-![To-Do List Application](../Task-2-To-Do-List/screenshots/to-do-list-output.png)
+<img width="1022" height="690" alt="image" src="https://github.com/user-attachments/assets/6877b847-969e-4e5e-9177-0caaebc50c79" />
+
+<img width="1001" height="535" alt="image" src="https://github.com/user-attachments/assets/efa04a52-d68c-4213-bbdd-b11a9b8b1ece" />
 
 ---
 
@@ -105,7 +107,7 @@ Developed a Python program that reads a text file and generates an analysis repo
 
 **Output Screenshot:**
 
-![Word Count Output](../Task-3-Word-Count/screenshots/word-count-output.png)
+<img width="974" height="685" alt="image" src="https://github.com/user-attachments/assets/2e8a8de1-6b34-4dbc-818a-8ebfc223d0d4" />
 
 ---
 
@@ -135,7 +137,7 @@ Developed a Python program that reads a text file, searches for a specified word
 
 **Output Screenshot:**
 
-![File Handling Output](../Task-4-File-Handling/screenshots/file-handling-output.png)
+<img width="970" height="295" alt="image" src="https://github.com/user-attachments/assets/67e23854-0fe7-4ce9-9f56-1c086c1d6f87" />
 
 ---
 
@@ -171,7 +173,7 @@ Developed a Python-based currency converter that retrieves the latest available 
 
 **Output Screenshot:**
 
-![Currency Converter Output](../Task-5-Currency-Converter/screenshots/currency-converter-output.png)
+<img width="961" height="366" alt="image" src="https://github.com/user-attachments/assets/addb3366-36a3-495c-add7-7f597bb27614" />
 
 ---
 
@@ -207,7 +209,7 @@ Developed a Python web scraping program using Requests and BeautifulSoup to retr
 
 **Output Screenshot:**
 
-![Web Scraping Output](../Task-6-Web-Scraping/screenshots/web-scraping-output.png)
+<img width="974" height="512" alt="image" src="https://github.com/user-attachments/assets/e1939803-ade7-47f5-b37e-bee478386b07" />
 
 ---
 
